@@ -1,0 +1,3 @@
+Provide the location of the csv file to be processed (registration.csv): registration.csv
+Provide a location for the output (c:/tmp/output.txt): c:/tmp/output.txt
+The output file can be found at: c:/tmp/output.txt
